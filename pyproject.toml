@@ -22,7 +22,7 @@ pyyaml = "*"
 python-dateutil = "^2.9.0.post0"
 python-dotenv = "^1.2.1"
 langgraph-cli = {extras = ["inmem"], version = "^0.4.23"}
-langgraph-api = "^0.8.0"
+langgraph-api = ">=0.8,<0.10"
 
 [tool.poetry.group.dev.dependencies]
 ipykernel = "^6.29.4"
